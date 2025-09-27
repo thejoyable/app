@@ -32,6 +32,7 @@ import {
 
 const TeacherDashboard = () => {
   const { user, logout } = useAuth();
+  const { toast } = useToast();
   const [activeTab, setActiveTab] = useState('dashboard');
   const [selectedBatch, setSelectedBatch] = useState(null);
 
