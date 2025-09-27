@@ -17,7 +17,8 @@ import {
   Plus,
   Edit,
   Trash2,
-  Eye
+  Eye,
+  AlertTriangle
 } from 'lucide-react';
 import {
   mockBatches,
